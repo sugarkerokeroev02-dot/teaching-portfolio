@@ -5,5 +5,5 @@ export default defineConfig({
   plugins: [react()],
   // GitHub Pages: change this to '/YOUR-REPOSITORY-NAME/' before deployment.
   // If deploying to username.github.io, keep '/'.
-  base: '/',
+  base: '/teaching-portfolio/',
 })
