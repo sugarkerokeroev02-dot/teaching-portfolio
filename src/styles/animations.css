@@ -1,0 +1,100 @@
+/* =====================================
+   STATIC SECTION BACKGROUNDS
+===================================== */
+
+#introduction,
+#philosophy,
+#observation,
+#activities,
+#references {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: 200% 200%;
+}
+
+/* INTRODUCTION — green and violet */
+#introduction {
+  background-color: #08090d;
+  background-image:
+    radial-gradient(
+      ellipse at 15% 20%,
+      rgba(184, 255, 69, 0.15),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 75%,
+      rgba(130, 80, 255, 0.16),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #08090d, #10121b, #08090d);
+}
+
+/* PHILOSOPHY — blue and green */
+#philosophy {
+  background-color: #08090d;
+  background-image:
+    radial-gradient(
+      ellipse at 20% 30%,
+      rgba(0, 190, 255, 0.17),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 80% 70%,
+      rgba(184, 255, 69, 0.13),
+      transparent 45%
+    ),
+    linear-gradient(120deg, #08090d, #101827, #08090d);
+}
+
+/* OBSERVATION — amber and coral */
+#observation {
+  background-color: #08090d;
+  background-image:
+    radial-gradient(
+      ellipse at 10% 80%,
+      rgba(255, 150, 65, 0.15),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 90% 15%,
+      rgba(255, 80, 120, 0.12),
+      transparent 45%
+    ),
+    linear-gradient(140deg, #08090d, #191018, #08090d);
+}
+
+/* ACTIVITIES — pink and electric blue */
+#activities {
+  background-color: #08090d;
+  background-image:
+    radial-gradient(
+      ellipse at 15% 25%,
+      rgba(255, 70, 170, 0.14),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(65, 130, 255, 0.17),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #08090d, #15101d, #08090d);
+}
+
+/* REFERENCES — violet and blue */
+#references {
+  background-color: #08090d;
+  background-image:
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(135, 75, 255, 0.17),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 15% 85%,
+      rgba(50, 160, 255, 0.13),
+      transparent 45%
+    ),
+    linear-gradient(130deg, #08090d, #111323, #08090d);
+}
