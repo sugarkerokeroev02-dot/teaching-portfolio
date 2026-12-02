@@ -94,11 +94,6 @@ export default function App() {
             </article>
 
             <article className="intro-card reveal">
-              <span className="intro-card-number">
-                02 / PEDAGOGICAL FOUNDATIONS
-              </span>
-              <h3>From theory to practice</h3>
-
               <p>
                 The organization of the ten lesson plans included in this
                 portfolio is based on the lesson planning models and teaching
