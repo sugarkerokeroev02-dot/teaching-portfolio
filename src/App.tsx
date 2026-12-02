@@ -207,35 +207,74 @@ export default function App() {
             intro="Noticing classroom practices, interpreting decisions and reflecting on possibilities."
           />
 
-          <div className="observation-pdf">
-            <div className="observation-pdf-heading">
-              <div>
-                <span>DOCUMENT / ORIGINAL REPORT</span>
-                <h3>Class Observation Form</h3>
-                <p>Full observation document · Lily and Santiago</p>
+          <div className="observation-media-grid">
+            <div className="observation-pdf">
+              <div className="observation-pdf-heading">
+                <div>
+                  <span>DOCUMENT / ORIGINAL REPORT</span>
+                  <h3>Class Observation Form</h3>
+                  <p>Full observation document · Lily and Santiago</p>
+                </div>
+
+                <a
+                  href={`${import.meta.env.BASE_URL}documents/class-observation.pdf`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  OPEN PDF ↗
+                </a>
               </div>
+
+              <iframe
+                src={`${import.meta.env.BASE_URL}documents/class-observation.pdf`}
+                title="Class Observation Form — Lily and Santiago"
+                className="observation-pdf-frame"
+              />
 
               <a
                 href={`${import.meta.env.BASE_URL}documents/class-observation.pdf`}
-                target="_blank"
-                rel="noopener noreferrer"
+                download="Class-Observation-Form.pdf"
               >
-                OPEN PDF ↗
+                ↓ DOWNLOAD THE ORIGINAL DOCUMENT
               </a>
             </div>
 
-            <iframe
-              src={`${import.meta.env.BASE_URL}documents/class-observation.pdf`}
-              title="Class Observation Form — Lily and Santiago"
-              className="observation-pdf-frame"
-            />
+            <div className="observation-video">
+              <div className="observation-pdf-heading">
+                <div>
+                  <span>VIDEO / CLASSROOM EXPERIENCE</span>
+                  <h3>Classroom Observation</h3>
+                  <p>Watch the classroom observation video · Lily and Santiago</p>
+                </div>
+              </div>
 
-            <a
-              href={`${import.meta.env.BASE_URL}documents/class-observation.pdf`}
-              download="Class-Observation-Form.pdf"
-            >
-              ↓ DOWNLOAD THE ORIGINAL DOCUMENT
-            </a>
+              <button
+                className="philosophy-video-preview observation-video-preview"
+                type="button"
+                onClick={() => {
+                  setActiveVideo("DdqOHaLlimE");
+                  setVideoOpen(true);
+                }}
+                aria-label="Watch classroom observation video"
+              >
+                <img
+                  src="https://img.youtube.com/vi/DdqOHaLlimE/hqdefault.jpg"
+                  alt="Classroom observation video preview"
+                />
+                <span className="philosophy-play">▶</span>
+              </button>
+
+              <button
+                className="observation-video-link"
+                type="button"
+                onClick={() => {
+                  setActiveVideo("DdqOHaLlimE");
+                  setVideoOpen(true);
+                }}
+              >
+                ▶ WATCH CLASSROOM OBSERVATION
+              </button>
+            </div>
           </div>
         </section>
 

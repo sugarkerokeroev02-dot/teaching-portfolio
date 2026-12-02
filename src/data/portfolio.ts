@@ -198,6 +198,7 @@ export const activities: Activity[] = [
   {
     number: "09",
     title: "Vacation Plans: Be Going To",
+    pdf: "Lesson_Plan_Going_To_ESA (IA).pdf",
     docx: "Lesson_Plan_Going_To_ESA (IA).docx",
     skill: "Listening · Reading · Speaking · Writing",
     level: "A2",
@@ -226,6 +227,7 @@ export const activities: Activity[] = [
   {
     number: "10",
     title: "Healthy Habits: Should and Shouldn't",
+    pdf: "Lesson_Plan_Healthy_Habits_Should_ESA (IA).pdf",
     docx: "Lesson_Plan_Healthy_Habits_Should_ESA (IA).docx",
     skill: "Listening · Reading · Speaking · Writing",
     level: "A2",
