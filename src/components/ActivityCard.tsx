@@ -17,6 +17,9 @@ export default function ActivityCard({ activity }: { activity: Activity }) {
       >
         <div className="activity-title-row">
           <h3>{activity.title}</h3>
+          {activity.aiGenerated && (
+            <span className="ai-generated-badge">AI-GENERATED</span>
+          )}
           <span className="plus">{expanded ? "−" : "+"}</span>
         </div>
       </button>

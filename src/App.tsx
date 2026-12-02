@@ -241,33 +241,18 @@ export default function App() {
 
         <section id="activities" className="content-section activities-section">
           <SectionHeading
-            title="Activities"
-            intro="Ten adaptable activity concepts across language skills, interaction and classroom purposes. Select a card to see its outline."
+            title="Lesson Plans"
           />
-          <div className="activity-summary">
-            <span>10 ACTIVITIES</span>
-            <span>VARIED SKILLS</span>
-            <span>ADAPTABLE MATERIALS</span>
-          </div>
           <div className="activities-grid">
             {activities.map((activity) => (
               <ActivityCard key={activity.number} activity={activity} />
             ))}
-          </div>
-          <div className="materials-callout">
-            <span>↳ MATERIALS CHECKLIST</span>
-            <p>
-              For the final portfolio, attach the actual flashcards, worksheets,
-              pictures, links to videos or apps, assessment tools and any
-              adapted source references for each lesson plan.
-            </p>
           </div>
         </section>
 
         <section id="references" className="content-section references-section">
           <SectionHeading
             title="References"
-            intro="A transparent record of the literature and materials that inform this portfolio."
           />
           <div className="references-list">
             {references.map((reference, i) => {
@@ -289,9 +274,6 @@ export default function App() {
                 </div>
               );
             })}
-          </div>
-          <div className="apa-note">
-            REFERENCE STYLE <strong>APA / 7TH EDITION</strong>
           </div>
         </section>
       </main>

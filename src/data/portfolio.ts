@@ -11,13 +11,14 @@ export type Activity = {
   procedure: string[];
   pdf?: string;
   docx?: string;
+  aiGenerated?: boolean;
 };
 
 export const contents = [
   { number: "01", label: "Introduction", id: "introduction" },
   { number: "02", label: "Philosophy of teaching", id: "philosophy" },
   { number: "03", label: "Class observation report", id: "observation" },
-  { number: "04", label: "Activities", id: "activities" },
+  { number: "04", label: "Lesson Plans", id: "activities" },
   { number: "05", label: "References", id: "references" },
 ];
 
@@ -196,45 +197,59 @@ export const activities: Activity[] = [
   },
   {
     number: "09",
-    title: "Reading Jigsaw",
-    skill: "Reading · Speaking",
-    level: "B1",
-    age: "14–17 years",
-    duration: "45 min",
+    title: "Vacation Plans: Be Going To",
+    docx: "Lesson_Plan_Going_To_ESA (IA).docx",
+    skill: "Listening · Reading · Speaking · Writing",
+    level: "A2",
+    age: "11–12 years",
+    duration: "50 min",
     description:
-      "Each group becomes an expert on one part of a text and teaches its main ideas to peers.",
+      "Learners use audiovisual input, transcripts and visual prompts to plan a dream vacation and present their ideas collaboratively.",
     objective:
-      "Identify main ideas and communicate a concise summary of an assigned text.",
+      "Collaboratively produce a coherent 4-to-5-sentence vacation paragraph using be going to to express future intentions with at least 85% grammatical accuracy.",
     materials: [
-      "Text divided into sections",
-      "Expert notes sheet",
-      "Summary organizer",
+      "Canva vacation slide deck",
+      "YouTube holiday-planning video",
+      "Printed video transcript",
+      "Vacation action flashcards",
+      "Projector and whiteboard",
     ],
     procedure: [
-      "Create expert groups and assign one section to each.",
-      "Learners annotate key ideas and unfamiliar words.",
-      "Regroup so each team has one expert per section.",
-      "Students teach their section and complete a shared summary.",
+      "Engage: introduce vacation plans through questions and visual prompts.",
+      "Study: analyze a video transcript and identify the be going to structure.",
+      "Practice: write sentences from visual vacation-action prompts.",
+      "Activate: collaborate on a dream vacation paragraph and present it.",
+      "Close: assign an individual paragraph about upcoming holiday plans.",
     ],
+    aiGenerated: true,
   },
   {
     number: "10",
-    title: "Exit Ticket Reflection",
-    skill: "Writing",
-    level: "A1–B1",
-    age: "10–17 years",
-    duration: "5–8 min",
+    title: "Healthy Habits: Should and Shouldn't",
+    docx: "Lesson_Plan_Healthy_Habits_Should_ESA (IA).docx",
+    skill: "Listening · Reading · Speaking · Writing",
+    level: "A2",
+    age: "11–12 years",
+    duration: "50 min",
     description:
-      "A short end-of-lesson reflection that makes learning visible and informs the next class.",
+      "Learners analyze unhealthy lifestyle habits and collaborate as wellness coaches to create practical recommendations.",
     objective:
-      "Communicate one learning point, one question and one self-assessment.",
-    materials: ["Exit-ticket slips or digital form", "Collection box"],
-    procedure: [
-      "Display three prompts: I learned…, I can…, I still wonder….",
-      "Learners answer independently before leaving.",
-      "Review responses after class.",
-      "Use patterns in responses to plan the next lesson.",
+      "Compose and present a 4-to-5-sentence Healthy Lifestyle Prescription using should and shouldn't with at least 85% grammatical accuracy.",
+    materials: [
+      "Canva lifestyle contrast presentation",
+      "Healthy habits video and printed transcript",
+      "Patient Lifestyle Case Cards",
+      "Health-problem visual prompts",
+      "Projector, speakers and whiteboard",
     ],
+    procedure: [
+      "Engage: compare healthy and unhealthy routines through visual prompts.",
+      "Study: identify should and shouldn't in an audiovisual dialogue and practice the sentence structure.",
+      "Practice: write recommendations for everyday health problems.",
+      "Activate: work as wellness coaches to write and present a Healthy Lifestyle Prescription.",
+      "Close: complete an exit check and a Personal Wellness Audit for homework.",
+    ],
+    aiGenerated: true,
   },
 ];
 
